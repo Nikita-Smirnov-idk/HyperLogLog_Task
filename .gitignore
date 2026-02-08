@@ -1,0 +1,23 @@
+# Build
+build/
+cmake-build-debug/
+*.o
+*.a
+*.dylib
+hyperloglog_experiment
+untitled10
+
+# IDE
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+venv/
+.venv/
+
+# Optional: раскомментируйте, если не хотите коммитить сгенерированные данные/графики
+# data/
+# plots/

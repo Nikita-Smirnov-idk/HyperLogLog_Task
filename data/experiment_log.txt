@@ -1,0 +1,13 @@
+B = 14 (m = 16384), step = 10%, runs = 25
+Hash uniformity (100 buckets, 50000 samples): min=412 max=621 expected mean=500
+B	m	estimate	relative_err(%)
+10	1024	49924.6	3.9252%
+12	4096	48749.2	1.47834%
+14	16384	48463.6	0.883884%
+16	65536	47842.1	-0.409908%
+Stream size 10000: wrote graph1 and graph2 CSVs
+Stream size 50000: wrote graph1 and graph2 CSVs
+Stream size 100000: wrote graph1 and graph2 CSVs
+Stream size 10000: wrote improved_graph1 and graph2 CSVs
+Stream size 50000: wrote improved_graph1 and graph2 CSVs
+Stream size 100000: wrote improved_graph1 and graph2 CSVs
